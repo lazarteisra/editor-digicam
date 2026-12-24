@@ -1,0 +1,14 @@
+{
+  "nombre": "Flash de noche",
+  "ajustes": {
+    "exposicion": 10,
+    "contraste": 34,
+    "sombras": -18,
+    "luces": 10,
+    "saturacion": 6,
+    "calidez": -8,
+    "nitidez": 30,
+    "grano": 14,
+    "vineta": 24
+  }
+}

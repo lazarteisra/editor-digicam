@@ -1,0 +1,13 @@
+{
+  "nombre": "Desvanecido",
+  "ajustes": {
+    "exposicion": 8,
+    "contraste": -32,
+    "sombras": 36,
+    "luces": -14,
+    "saturacion": -18,
+    "calidez": 12,
+    "nitidez": 10,
+    "grano": 16
+  }
+}

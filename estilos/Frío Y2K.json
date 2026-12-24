@@ -1,0 +1,13 @@
+{
+  "nombre": "Frío Y2K",
+  "ajustes": {
+    "exposicion": 10,
+    "contraste": 20,
+    "luces": 8,
+    "saturacion": -8,
+    "vibracion": 10,
+    "calidez": -36,
+    "tinte": -6,
+    "nitidez": 30
+  }
+}

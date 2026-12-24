@@ -1,0 +1,12 @@
+{
+  "nombre": "Cálido",
+  "ajustes": {
+    "exposicion": 5,
+    "contraste": 12,
+    "sombras": 10,
+    "vibracion": 18,
+    "calidez": 34,
+    "tinte": 4,
+    "nitidez": 18
+  }
+}

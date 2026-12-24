@@ -1,0 +1,11 @@
+{
+  "nombre": "Blanco y negro",
+  "ajustes": {
+    "contraste": 26,
+    "sombras": 6,
+    "saturacion": -100,
+    "nitidez": 26,
+    "grano": 18,
+    "vineta": 10
+  }
+}

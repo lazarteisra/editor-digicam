@@ -1,0 +1,20 @@
+{
+  "camara": "DSC-W650",
+  "ancho_ref": 4608,
+  "alto_ref": 3456,
+  "nota": "Curva x(y) = c + q*t^2 + r*t^4, con t de -1 a 1 en el alto completo. Medida una sola vez, por distancia focal (mm).",
+  "semiancho": 2,
+  "color": 4,
+  "iso_alto": 3200,
+  "semiancho_iso_alto": 6,
+  "curvas": [
+    {"focal": 4.5,   "c": 2533.75, "q": 14.0, "r": 2.0, "fotos": ["DSC00065", "DSC00067", "DSC00068", "DSC00071", "DSC00072", "DSC00074", "DSC00077"]},
+    {"focal": 6.25,  "c": 2544.0,  "q": 4.0,  "r": 1.0, "fotos": ["DSC00054", "DSC00106"]},
+    {"focal": 7.4,   "c": 2547.0,  "q": 0.0,  "r": 2.0, "fotos": ["DSC00083", "DSC00084", "DSC00085", "DSC00086", "DSC00087"]},
+    {"focal": 8.62,  "c": 2550.0,  "q": -3.0, "r": 2.0, "fotos": ["DSC00078"]},
+    {"focal": 9.98,  "c": 2550.25, "q": -4.0, "r": 3.0, "fotos": ["DSC00053", "DSC00080", "DSC00081", "DSC00082", "DSC00107", "DSC00108"]},
+    {"focal": 11.75, "c": 2551.0,  "q": -4.0, "r": 2.0, "fotos": ["DSC00052", "DSC00079"]},
+    {"focal": 13.81, "c": 2552.25, "q": -4.5, "r": 2.0, "fotos": ["DSC00076"]},
+    {"focal": 22.5,  "c": 2551.0,  "q": 0.0,  "r": 0.0, "fotos": ["DSC00104"]}
+  ]
+}

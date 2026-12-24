@@ -1,0 +1,11 @@
+.venv*/
+__pycache__/
+.pytest_cache/
+errores.txt
+*.log
+*.JPG
+*.jpg
+*.jpeg
+*.MP4
+*.JPG.json
+*.tmp

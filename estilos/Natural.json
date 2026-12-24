@@ -1,0 +1,10 @@
+{
+  "nombre": "Natural",
+  "ajustes": {
+    "contraste": 12,
+    "sombras": 12,
+    "luces": -8,
+    "vibracion": 18,
+    "nitidez": 22
+  }
+}
